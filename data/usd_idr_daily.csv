@@ -1,5 +1,4 @@
 series_id,nama,satuan,periode,nilai,sumber,lisensi
-fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2021-12-08,14343.0,fx,ECB euro foreign exchange reference rates (boleh dipakai ulang dengan atribusi)
 fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2021-12-09,14381.0,fx,ECB euro foreign exchange reference rates (boleh dipakai ulang dengan atribusi)
 fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2021-12-10,14373.0,fx,ECB euro foreign exchange reference rates (boleh dipakai ulang dengan atribusi)
 fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2021-12-13,14325.0,fx,ECB euro foreign exchange reference rates (boleh dipakai ulang dengan atribusi)
@@ -1280,3 +1279,4 @@ fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2026-12-03,18405.0,fx,ECB euro foreign exch
 fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2026-12-04,18407.0,fx,ECB euro foreign exchange reference rates (boleh dipakai ulang dengan atribusi)
 fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2026-12-07,18375.0,fx,ECB euro foreign exchange reference rates (boleh dipakai ulang dengan atribusi)
 fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2026-12-08,18398.0,fx,ECB euro foreign exchange reference rates (boleh dipakai ulang dengan atribusi)
+fx:USDIDR,Kurs USD/IDR,IDR per 1 USD,2026-12-09,18375.0,fx,ECB euro foreign exchange reference rates (boleh dipakai ulang dengan atribusi)
